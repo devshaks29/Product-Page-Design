@@ -1,0 +1,374 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumos One - High Fidelity Audio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar hiding for gallery */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Custom radio inputs for color selection */
+        input[type="radio"]:checked + label {
+            box-shadow: 0 0 0 2px white, 0 0 0 4px #18181b;
+        }
+        /* Smooth details animation */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-white text-zinc-600 antialiased selection:bg-zinc-900 selection:text-white pb-12">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-zinc-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-8">
+                    <a href="#" class="text-xl font-semibold tracking-tighter text-zinc-900">LUMOS</a>
+                    <div class="hidden md:flex items-center gap-6 text-sm font-medium text-zinc-500">
+                        <a href="#" class="hover:text-zinc-900 transition-colors">Audio</a>
+                        <a href="#" class="hover:text-zinc-900 transition-colors">Accessories</a>
+                        <a href="#" class="hover:text-zinc-900 transition-colors">Support</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button class="p-2 hover:bg-zinc-50 rounded-full transition-colors text-zinc-900">
+                        <span class="iconify" data-icon="lucide:search" data-width="20"></span>
+                    </button>
+                    <button class="relative p-2 hover:bg-zinc-50 rounded-full transition-colors text-zinc-900">
+                        <span class="iconify" data-icon="lucide:shopping-bag" data-width="20"></span>
+                        <span class="absolute top-1 right-0.5 flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-zinc-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-zinc-900"></span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Product Section -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+        <div class="lg:grid lg:grid-cols-12 lg:gap-16">
+            
+            <!-- Gallery Section (Left) -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                <!-- Main Image -->
+                <div class="relative bg-zinc-50 rounded-2xl overflow-hidden aspect-[4/3] group">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&amp;w=2670&amp;auto=format&amp;fit=crop" alt="Lumos One Headphones" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out">
+                    <div class="absolute top-4 left-4">
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium bg-white/90 text-zinc-800 backdrop-blur-sm shadow-sm border border-zinc-200/50">
+                            New Release
+                        </span>
+                    </div>
+                </div>
+                <!-- Thumbnails Grid -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-zinc-50 rounded-xl overflow-hidden aspect-square">
+                        <img src="https://images.unsplash.com/photo-1613040809024-b4ef7ba99bc3?q=80&amp;w=2670&amp;auto=format&amp;fit=crop" alt="Side View" class="w-full h-full object-cover">
+                    </div>
+                    <div class="bg-zinc-50 rounded-xl overflow-hidden aspect-square">
+                        <img src="https://images.unsplash.com/photo-1585298723682-7115561c51b7?q=80&amp;w=2564&amp;auto=format&amp;fit=crop" alt="Detail View" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Info Section (Right) -->
+            <div class="lg:col-span-5 mt-10 lg:mt-0 flex flex-col">
+                <!-- Breadcrumbs -->
+                <nav class="flex items-center text-xs text-zinc-400 mb-4">
+                    <a href="#" class="hover:text-zinc-900 transition-colors">Home</a>
+                    <span class="mx-2">/</span>
+                    <a href="#" class="hover:text-zinc-900 transition-colors">Audio</a>
+                    <span class="mx-2">/</span>
+                    <span class="text-zinc-900 font-medium">Lumos One</span>
+                </nav>
+
+                <!-- Header -->
+                <h1 class="text-4xl sm:text-5xl font-semibold tracking-tight text-zinc-900 mb-4">Lumos One</h1>
+                
+                <div class="flex items-center gap-4 mb-6">
+                    <p class="text-2xl font-medium text-zinc-900">$349</p>
+                    <div class="h-4 w-px bg-zinc-200"></div>
+                    <div class="flex items-center gap-1">
+                        <span class="iconify text-zinc-900" data-icon="lucide:star" data-width="14"></span>
+                        <span class="iconify text-zinc-900" data-icon="lucide:star" data-width="14"></span>
+                        <span class="iconify text-zinc-900" data-icon="lucide:star" data-width="14"></span>
+                        <span class="iconify text-zinc-900" data-icon="lucide:star" data-width="14"></span>
+                        <span class="iconify text-zinc-900" data-icon="lucide:star" data-width="14"></span>
+                        <span class="text-xs font-medium text-zinc-500 ml-1">4.9 (128 Reviews)</span>
+                    </div>
+                </div>
+
+                <p class="text-base leading-relaxed text-zinc-500 mb-8">
+                    Experience sound in its purest form. The Lumos One combines aerospace-grade aluminum construction with our proprietary drivers for an immersive audio landscape. Active noise cancellation adapts to your environment in real-time.
+                </p>
+
+                <!-- Color Selector -->
+                <div class="mb-8">
+                    <h3 class="text-sm font-medium text-zinc-900 mb-3">Color</h3>
+                    <div class="flex items-center gap-4">
+                        <div class="relative">
+                            <input type="radio" name="color" id="color-black" class="peer sr-only" checked="">
+                            <label for="color-black" class="block w-8 h-8 rounded-full bg-zinc-900 cursor-pointer hover:opacity-90 transition-opacity"></label>
+                        </div>
+                        <div class="relative">
+                            <input type="radio" name="color" id="color-silver" class="peer sr-only">
+                            <label for="color-silver" class="block w-8 h-8 rounded-full bg-zinc-200 cursor-pointer hover:opacity-90 transition-opacity"></label>
+                        </div>
+                        <div class="relative">
+                            <input type="radio" name="color" id="color-navy" class="peer sr-only">
+                            <label for="color-navy" class="block w-8 h-8 rounded-full bg-[#1e293b] cursor-pointer hover:opacity-90 transition-opacity"></label>
+                        </div>
+                    </div>
+                    <p class="mt-2 text-xs text-zinc-400">Selected: Carbon Black</p>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex flex-col gap-4 mb-8">
+                    <button class="w-full bg-zinc-900 text-white font-medium h-12 rounded-lg hover:bg-zinc-800 transition-all flex items-center justify-center gap-2 shadow-sm hover:shadow-md">
+                        <span>Add to Cart</span>
+                        <span class="iconify" data-icon="lucide:arrow-right" data-width="16"></span>
+                    </button>
+                    <p class="text-xs text-center text-zinc-400 flex items-center justify-center gap-2">
+                        <span class="iconify text-green-600" data-icon="lucide:check-circle-2" data-width="14"></span>
+                        Free express shipping on orders over $100
+                    </p>
+                </div>
+
+                <!-- Feature List -->
+                <div class="border-t border-zinc-100 pt-6 space-y-4">
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 bg-zinc-50 rounded-md text-zinc-900">
+                            <span class="iconify" data-icon="lucide:waves" data-width="18"></span>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-medium text-zinc-900">Adaptive ANC</h4>
+                            <p class="text-xs text-zinc-500 mt-1">Filters out unwanted noise automatically.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="p-2 bg-zinc-50 rounded-md text-zinc-900">
+                            <span class="iconify" data-icon="lucide:battery-charging" data-width="18"></span>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-medium text-zinc-900">30-Hour Battery</h4>
+                            <p class="text-xs text-zinc-500 mt-1">All-day listening on a single charge.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Marketing / Bento Grid Section -->
+    <section class="border-t border-zinc-100 bg-zinc-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="max-w-2xl mb-12">
+                <h2 class="text-3xl font-semibold tracking-tight text-zinc-900 mb-4">Designed for the purist.</h2>
+                <p class="text-zinc-500">Every detail of the Lumos One has been engineered for clarity, comfort, and durability. It's not just a headphone; it's a sanctuary.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="md:col-span-2 bg-white p-8 rounded-2xl border border-zinc-100 shadow-sm flex flex-col justify-between h-80 relative overflow-hidden group">
+                    <div class="relative z-10">
+                        <div class="h-10 w-10 bg-zinc-100 rounded-lg flex items-center justify-center mb-6 text-zinc-900">
+                            <span class="iconify" data-icon="lucide:bluetooth" data-width="20"></span>
+                        </div>
+                        <h3 class="text-lg font-medium text-zinc-900 mb-2">Seamless Connectivity</h3>
+                        <p class="text-sm text-zinc-500 max-w-sm">Multipoint Bluetooth 5.2 allows you to switch effortlessly between your laptop and phone.</p>
+                    </div>
+                    <!-- Decorative element -->
+                    <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-zinc-50 rounded-full group-hover:bg-zinc-100 transition-colors duration-500"></div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-zinc-900 p-8 rounded-2xl shadow-sm flex flex-col justify-between h-80 text-white relative overflow-hidden">
+                    <div class="relative z-10">
+                         <div class="h-10 w-10 bg-zinc-800 rounded-lg flex items-center justify-center mb-6 text-white">
+                            <span class="iconify" data-icon="lucide:mic" data-width="20"></span>
+                        </div>
+                        <h3 class="text-lg font-medium text-white mb-2">Crystal Clear Calls</h3>
+                        <p class="text-sm text-zinc-400">Beamforming microphones isolate your voice from background noise.</p>
+                    </div>
+                    <div class="absolute top-0 right-0 w-full h-full bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-zinc-800 to-transparent opacity-50"></div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl border border-zinc-100 shadow-sm h-80">
+                     <div class="h-10 w-10 bg-zinc-100 rounded-lg flex items-center justify-center mb-6 text-zinc-900">
+                        <span class="iconify" data-icon="lucide:feather" data-width="20"></span>
+                    </div>
+                    <h3 class="text-lg font-medium text-zinc-900 mb-2">Featherlight Comfort</h3>
+                    <p class="text-sm text-zinc-500 mb-4">Memory foam ear cups wrapped in protein leather adapt to your unique shape for hours of fatigue-free listening.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="md:col-span-2 bg-white p-8 rounded-2xl border border-zinc-100 shadow-sm h-80 relative overflow-hidden flex items-center">
+                    <div class="grid md:grid-cols-2 gap-8 w-full z-10">
+                        <div>
+                             <div class="h-10 w-10 bg-zinc-100 rounded-lg flex items-center justify-center mb-6 text-zinc-900">
+                                <span class="iconify" data-icon="lucide:equalizer" data-width="20"></span>
+                            </div>
+                            <h3 class="text-lg font-medium text-zinc-900 mb-2">Custom EQ App</h3>
+                            <p class="text-sm text-zinc-500">Tailor the sound signature to your preference using our intuitive mobile application.</p>
+                        </div>
+                        <div class="bg-zinc-50 rounded-xl h-full w-full min-h-[160px] flex items-center justify-center border border-zinc-100">
+                            <!-- Abstract UI representation -->
+                             <div class="flex gap-1 items-end h-12">
+                                <div class="w-1.5 bg-zinc-300 rounded-full h-4 animate-[pulse_1s_ease-in-out_infinite]"></div>
+                                <div class="w-1.5 bg-zinc-800 rounded-full h-8 animate-[pulse_1.2s_ease-in-out_infinite]"></div>
+                                <div class="w-1.5 bg-zinc-400 rounded-full h-6 animate-[pulse_1.1s_ease-in-out_infinite]"></div>
+                                <div class="w-1.5 bg-zinc-900 rounded-full h-10 animate-[pulse_1.3s_ease-in-out_infinite]"></div>
+                                <div class="w-1.5 bg-zinc-500 rounded-full h-5 animate-[pulse_1.4s_ease-in-out_infinite]"></div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specs & FAQ -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid md:grid-cols-2 gap-16">
+            
+            <!-- Specs -->
+            <div>
+                <h3 class="text-xl font-semibold tracking-tight text-zinc-900 mb-8">Specifications</h3>
+                <div class="space-y-0">
+                    <div class="flex justify-between py-4 border-b border-zinc-100">
+                        <span class="text-sm text-zinc-500">Weight</span>
+                        <span class="text-sm font-medium text-zinc-900">250g</span>
+                    </div>
+                    <div class="flex justify-between py-4 border-b border-zinc-100">
+                        <span class="text-sm text-zinc-500">Battery Life</span>
+                        <span class="text-sm font-medium text-zinc-900">Up to 30 hours</span>
+                    </div>
+                    <div class="flex justify-between py-4 border-b border-zinc-100">
+                        <span class="text-sm text-zinc-500">Charge Time</span>
+                        <span class="text-sm font-medium text-zinc-900">2 hours (USB-C)</span>
+                    </div>
+                    <div class="flex justify-between py-4 border-b border-zinc-100">
+                        <span class="text-sm text-zinc-500">Bluetooth</span>
+                        <span class="text-sm font-medium text-zinc-900">5.2 with aptX HD</span>
+                    </div>
+                    <div class="flex justify-between py-4 border-b border-zinc-100">
+                        <span class="text-sm text-zinc-500">Driver</span>
+                        <span class="text-sm font-medium text-zinc-900">40mm Dynamic</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ -->
+            <div>
+                <h3 class="text-xl font-semibold tracking-tight text-zinc-900 mb-8">Common Questions</h3>
+                <div class="space-y-4">
+                    <details class="group bg-zinc-50 rounded-lg p-4 cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium text-zinc-900 text-sm">
+                            Can I connect to two devices at once?
+                            <span class="text-zinc-400 group-open:rotate-180 transition-transform duration-200">
+                                <span class="iconify" data-icon="lucide:chevron-down" data-width="16"></span>
+                            </span>
+                        </summary>
+                        <p class="text-zinc-500 text-sm mt-3 leading-relaxed">
+                            Yes, Lumos One supports multipoint connectivity, allowing you to seamlessly switch audio between your computer and mobile device.
+                        </p>
+                    </details>
+
+                    <details class="group bg-zinc-50 rounded-lg p-4 cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium text-zinc-900 text-sm">
+                            Is it water resistant?
+                            <span class="text-zinc-400 group-open:rotate-180 transition-transform duration-200">
+                                <span class="iconify" data-icon="lucide:chevron-down" data-width="16"></span>
+                            </span>
+                        </summary>
+                        <p class="text-zinc-500 text-sm mt-3 leading-relaxed">
+                            The headphones are IPX4 rated, meaning they are resistant to water splashes from any direction and sweat, making them safe for workouts.
+                        </p>
+                    </details>
+
+                    <details class="group bg-zinc-50 rounded-lg p-4 cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium text-zinc-900 text-sm">
+                            What is the warranty policy?
+                            <span class="text-zinc-400 group-open:rotate-180 transition-transform duration-200">
+                                <span class="iconify" data-icon="lucide:chevron-down" data-width="16"></span>
+                            </span>
+                        </summary>
+                        <p class="text-zinc-500 text-sm mt-3 leading-relaxed">
+                            We offer a 2-year limited warranty covering any manufacturing defects. We also offer a 30-day money-back guarantee.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-100 bg-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <a href="#" class="text-lg font-semibold tracking-tighter text-zinc-900 mb-4 block">LUMOS</a>
+                    <p class="text-sm text-zinc-400">Redefining the way you listen.</p>
+                </div>
+                <div>
+                    <h4 class="font-medium text-zinc-900 text-sm mb-4">Shop</h4>
+                    <ul class="space-y-2 text-sm text-zinc-500">
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Headphones</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Earbuds</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium text-zinc-900 text-sm mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm text-zinc-500">
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Warranty</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-medium text-zinc-900 text-sm mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm text-zinc-500">
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">About</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Stories</a></li>
+                        <li><a href="#" class="hover:text-zinc-900 transition-colors">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-zinc-100 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-zinc-400">© 2024 Lumos Audio Inc. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition-colors">
+                        <span class="iconify" data-icon="lucide:twitter" data-width="16"></span>
+                    </a>
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition-colors">
+                        <span class="iconify" data-icon="lucide:instagram" data-width="16"></span>
+                    </a>
+                    <a href="#" class="text-zinc-400 hover:text-zinc-900 transition-colors">
+                        <span class="iconify" data-icon="lucide:facebook" data-width="16"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
